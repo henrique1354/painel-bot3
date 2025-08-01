@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Login</title></head>
+<body>
+  <% if (!user) { %>
+    <h2>Você não está logado.</h2>
+    <a href="/login">Login com Discord</a>
+  <% } else { %>
+    <h2>Bem-vindo, <%= user.username %>!</h2>
+    <a href="/dashboard">Ir para o painel</a> | <a href="/logout">Sair</a>
+  <% } %>
+</body>
+</html>

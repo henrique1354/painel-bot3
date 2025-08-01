@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Painel do Bot</title>
+</head>
+<body>
+  <h1>Painel de Configuração</h1>
+  <form action="/dashboard/save" method="POST">
+    <label>Prefixo:</label><br>
+    <input type="text" name="prefix" value="<%= config.prefix %>" /><br><br>
+
+    <label>Mensagem de boas-vindas:</label><br>
+    <textarea name="mensagem_boas_vindas"><%= config.mensagem_boas_vindas %></textarea><br><br>
+
+    <label>Mensagem de level up:</label><br>
+    <textarea name="mensagem_levelup"><%= config.mensagem_levelup %></textarea><br><br>
+
+    <label>Multiplicador de XP:</label><br>
+    <input type="number" step="0.1" name="multiplicador_xp" value="<%= config.multiplicador_xp %>" /><br><br>
+
+    <button type="submit">Salvar configurações</button>
+  </form>
+</body>
+</html>

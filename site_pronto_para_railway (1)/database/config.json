@@ -1,0 +1,6 @@
+{
+  "prefix": "!",
+  "mensagem_boas_vindas": "Olá {user}, bem-vindo ao servidor!",
+  "mensagem_levelup": "Parabéns, {user}, você subiu para o nível {level}!",
+  "multiplicador_xp": 1.0
+}
